@@ -3,6 +3,14 @@
 All notable changes to this project are documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- **4-Menu Knowledge Graph Universe** on branch `feat/knowledge-graph-universe` (`/`, `/galaxy`, `/helix`, `/veil`, `/cube`) with zero-dependency 3D-projected HTML5 `<canvas>` engine, pure read-only adapter, *kuril*/*nedil*/*mey* syllable strip, bidirectional Song ↔ JSON inspector (`side`, `stacked`, `diff`), Gaps Detector, and accessible 2D table; preserved split-folio reader at `/reader`.
+
+### Removed
+- Removed the legacy Python acquisition/reconciliation pipeline (`pipeline/`, `run_pipeline.py`, `requirements.txt`, `pyproject.toml`, `tests/test_pipeline.py`, `docs/DATA_PIPELINE.md`, local `cache/`), `tsconfig.tsbuildinfo`, and Python references across configs/docs; trimmed `data/checksums.sha256` to the `3` canonical `data/*` digests.
+
 ## [1.0.0] - 2026-12-30
 
 ### Added

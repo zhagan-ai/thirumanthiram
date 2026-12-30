@@ -20,25 +20,6 @@ tsconfig.tsbuildinfo
 /public/thirumanthiram-songs.json
 *.tmp
 
-# Raw third-party scrape cache (19.3 MB; reproducible via python run_pipeline.py)
-/cache/
-
-# Python pipeline
-__pycache__/
-*.py[cod]
-*$py.class
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.venv/
-venv/
-env/
-*.egg-info/
-.coverage
-htmlcov/
-/dist/
-/build/
-
 # Environment & secrets
 .env
 .env.*

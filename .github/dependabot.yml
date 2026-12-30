@@ -9,11 +9,6 @@ updates:
         patterns:
           - '*'
 
-  - package-ecosystem: pip
-    directory: /
-    schedule:
-      interval: weekly
-
   - package-ecosystem: github-actions
     directory: /
     schedule:

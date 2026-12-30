@@ -39,8 +39,6 @@
   "exclude": [
     "node_modules",
     "out",
-    ".next",
-    "cache",
-    "pipeline"
+    ".next"
   ]
 }

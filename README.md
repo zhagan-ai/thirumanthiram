@@ -1,14 +1,12 @@
-# திருமந்திரம் · Thirumanthiram Reading Instrument
+# திருமந்திரம் · Thirumanthiram Knowledge Graph & Reading Instrument
 
-A static-exported **Next.js (App Router, TypeScript, Tailwind CSS v4)** reading instrument for all **3,047 canonical Tamil verses** of **Thirumoolar's Thirumanthiram (திருமந்திரம்)** — the Tenth Thirumurai (`பத்தாம் திருமுறை`), spanning Tantram 0 (`பாயிரம்`) and Tantrams `1–9` — paired with its reproducible **Python acquisition/reconciliation pipeline** and **Ahead-of-Time (AOT) Node.js dataset compiler**.
+A static-exported **Next.js (App Router, TypeScript, Tailwind CSS v4)** application for all **3,047 canonical Tamil verses** of **Thirumoolar's Thirumanthiram (திருமந்திரம்)** — the Tenth Thirumurai (`பத்தாம் திருமுறை`), spanning Tantram 0 (`பாயிரம்`) and Tantrams `1–9` — featuring a **4-Menu 3D Knowledge Graph Universe** (`/galaxy`, `/helix`, `/veil`, `/cube`) and a preserved **Split-Folio Reader** (`/reader`).
 
 ## Overview
 
 ```mermaid
 flowchart LR
-  SRC["Project Madurai / Shaivam.org / Tamil Wikisource"] --> PY["Python Pipeline (run_pipeline.py)"]
-  PY --> DATA["data/thirumanthiram.json (3,047 verses, 3.97 MB)"]
-  DATA --> AOT["AOT Compiler (scripts/build-thirumanthiram-json.mjs)"]
+  DATA["data/thirumanthiram.json (3,047 verses, 3.97 MB)"] --> AOT["AOT Compiler (scripts/build-thirumanthiram-json.mjs)"]
   AOT --> MAN["public/data/manifest.json (71.8 KB)"]
   AOT --> CHK["public/data/chunks/chunk-0..121.json"]
   AOT --> IDX["public/data/search-index.json (lazy)"]
@@ -17,51 +15,38 @@ flowchart LR
   IDX --> NEXT
 ```
 
-## Key Features
+## Routes & Key Features
 
-- **Four exact themes** (`dark`, `light`, `abyss`, `paper`) with a static inline pre-hydration script preventing flash of wrong theme and zero React hydration mismatch.
-- **Tamil script fidelity**: `Noto Sans Tamil`, `Space Grotesk`, and `JetBrains Mono` via `next/font/google` (`display: 'swap'`), `1.95×` / `2.22×` unitless line-height, `S`/`M`/`L`/`XL` scaling, and verbatim Unicode NFC archaic Sandhi (`புணர்ச்சி`) preservation.
-- **Asymmetric split-folio stage**: 7/5 desktop split (`பாடல்` + provenance, `variant_readings[]`, `thirumurai_ref`, non-destructive grammar/OCR audit overlay) plus focus mode toggle and mobile/tablet segmented tabs (`பாடல்` | `தரவு` | `இலக்கணம்`) with horizontal swipe.
-- **Precision `<canvas>` timeline scrubber**: DPR-scaled timeline plotting all 3,047 verses, Tantram `0..9` boundaries, amber grammar/OCR ticks, hollow missing-field ticks, cyan bookmark dots, hover preview tooltip, and direct Arabic/Tamil jump (`1155` or `௧௧௫௫`).
-- **Command & Filter Drawer (`Ctrl+K` / `⌘K`)**: native modal `<dialog>` with lazy-loaded inverted postings-list search across Tamil tokens, phonetic-folded Tanglish, `tm-XXXX`, `10.XX.YY`, and Arabic/Tamil numerals, bitmask filter chips, and `Export Audit JSON`.
-- **Optional Tamil read-aloud**: Web Speech API (`ta-IN`) with graceful fallback when no Tamil voice is installed and cleanup on navigation or unmount.
-- **Compiler-grade static delivery**: SHA-256 content-addressable build cache (`.cache/tm-build.json`), JSON Schema Draft 2020-12 validation, 25-verse shards (`122` chunks, bounded 6-chunk LRU cache), zero-wait RSC Verse 1 initial render, and GitHub Pages subpath safety via `NEXT_PUBLIC_BASE_PATH`.
+- **`/` & `/galaxy/` — Spiral Galaxy**: 9 logarithmic spiral arms (`Tantras 1–9`) orbiting the `Payiram` core, Agama floor plates (`unassigned_agama` on `T3, T4, T7, T8, T9`), chapter convex hulls, void rings, and top `12` cross-Tantra verified lexical bridges.
+- **`/helix/` — Mantra Helix**: 3D rotating double helix visualizing cyclic Panchakshara (`நமசிவாய` / `சிவாயநம`) permutations (`17` deterministic regex hits) with `pranayama=1` pulse mode.
+- **`/veil/` — Twilight Veil**: *Sandhyabhasha* split-plane graph separating outer literal imagery from inner contemplative meaning, isolating interpretive metaphors strictly behind `mode=analogy`.
+- **`/cube/` — Projection Cube**: 3D orthogonal cube mapping **X = Tantra (`0–9`)**, **Y = Concept Cluster**, **Z = Metadata Completeness / Source**, with shadow lattice planes and camera presets (`Iso`, `Front`, `Top`, `Side`).
+- **`/reader/` — Split-Folio Reader**: four themes (`dark`, `light`, `abyss`, `paper`), `Noto Sans Tamil` / `Space Grotesk` / `JetBrains Mono` typography, DPR-scaled `<canvas>` timeline scrubber, native `<dialog>` Command & Filter drawer (`Ctrl+K` / `⌘K`), Tamil/Tanglish search, non-destructive grammar/OCR overlay, and optional `ta-IN` Web Speech read-aloud.
+- **Bidirectional Song ↔ JSON Inspector & Gaps Detector**: `side` / `stacked` / `diff` layouts, *kuril*/*nedil*/*mey* syllable strip (`derived`), clickable inline Tamil root chips, mirrored dashed Ghost Slots, accessible 2D table toggle, and shareable URL hash state (`#view=galaxy&v=270&mode=verified`).
 
 ## Quick Start
 
 ### Prerequisites
 
 - **Node.js** `>= 20` (`.nvmrc` pins `20`)
-- **Python** `>= 3.10` (only required if reproducing `data/thirumanthiram.json` from upstream sources or running Python tests)
 
 > **Windows PowerShell note**: If script execution policy blocks `npm.ps1`, run `npm.cmd` in place of `npm`.
 
-### 1. Run the Web Reading Instrument
+### 1. Run Development Server
 
 ```bash
 npm install
 npm run dev
 ```
 
-`npm run dev` automatically runs the AOT dataset compiler (`scripts/build-thirumanthiram-json.mjs`) before starting Next.js.
+`npm run dev` runs the AOT dataset compiler (`scripts/build-thirumanthiram-json.mjs`) before starting Next.js.
 
-### 2. Build and Preview the Production Static Export
+### 2. Build and Preview Production Static Export
 
 ```bash
 npm run build
-python -m http.server 4173 --bind 127.0.0.1 --directory out
+npx --yes serve@latest out
 ```
-
-Open `http://127.0.0.1:4173/`.
-
-### 3. Reproduce the Canonical Dataset (Optional)
-
-```bash
-pip install -r requirements.txt
-python run_pipeline.py
-```
-
-Raw upstream downloads are cached in `/cache/` (gitignored, `19.3 MB`, 59 files). Re-running `python run_pipeline.py --skip-network` rebuilds `data/*` offline when `/cache/` is present. See [docs/DATA_PIPELINE.md](docs/DATA_PIPELINE.md) for all flags.
 
 ## Commands Reference
 
@@ -70,21 +55,11 @@ Raw upstream downloads are cached in `/cache/` (gitignored, `19.3 MB`, 59 files)
 | `npm run dev` | Run AOT compiler (cached) and start Next.js dev server |
 | `npm run parse:data` | Run AOT compiler (`scripts/build-thirumanthiram-json.mjs`) |
 | `node scripts/build-thirumanthiram-json.mjs --force` | Force full AOT rebuild ignoring `.cache/tm-build.json` |
-| `npm test` | Run Node unit and artifact integrity tests (`node --test`) |
-| `npm run test:py` | Run Python ingestion pipeline unit tests (`unittest`) |
+| `npm test` | Run Node unit and integrity tests (`node --test`) |
 | `npm run typecheck` | Run `tsc --noEmit` |
 | `npm run lint` | Run ESLint across app and config files |
 | `npm run verify` | Run `typecheck`, `lint`, and `test` in sequence |
 | `npm run build` | Run `prebuild` compiler + Next.js static export to `./out` |
-
-## Keyboard Shortcuts
-
-| Shortcut | Action |
-|----------|--------|
-| `ArrowLeft` / `ArrowRight` | Previous / next song (ignored inside inputs or open drawer) |
-| `Ctrl+K` / `Cmd+K` | Toggle Command & Filter drawer |
-| `Escape` | Close drawer or typography menu |
-| `Home` / `End` / `PageUp` / `PageDown` | Move the timeline scrubber slider when focused |
 
 ## Canonical Dataset Summary
 
@@ -98,15 +73,14 @@ Raw upstream downloads are cached in `/cache/` (gitignored, `19.3 MB`, 59 files)
 | Audit cues (non-destructive) | `29` flagged verses (`16` non-4-line · `11` OCR Latin · `2` missing-vallinam · `0` encoding warnings) |
 | Normalization | Unicode NFC (`0` violations) |
 
-`public/thirumanthiram-songs.json` is an exact byte-for-byte copy of `data/thirumanthiram.json`. Canonical files are checksum-tracked in `data/checksums.sha256`.
+`public/thirumanthiram-songs.json` is an exact byte-for-byte copy of `data/thirumanthiram.json`. Canonical files are checksum-tracked in `data/checksums.sha256` (`3/3` files).
 
 ## Documentation Map
 
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — System design, directory map, and runtime performance budgets
-- [docs/DATA_PIPELINE.md](docs/DATA_PIPELINE.md) — Python ingestion, reconciliation, schema, checksums, and upstream caveats
 - [docs/AOT_COMPILER.md](docs/AOT_COMPILER.md) — Build cache, Tamil numerals, grammar analyzer, bitmasks, chunks, and search index
 - [docs/FRONTEND_AND_DESIGN.md](docs/FRONTEND_AND_DESIGN.md) — Theme tokens, WCAG contrast audit, typography, accessibility, and browser storage
-- [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) — Git init, GitHub Pages CI/CD, subpath testing, and troubleshooting
+- [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) — GitHub Pages CI/CD, subpath testing, and troubleshooting
 - [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [CHANGELOG.md](CHANGELOG.md) · [LICENSE](LICENSE)
 
 ## Attribution & License

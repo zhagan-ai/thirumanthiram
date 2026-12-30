@@ -4,10 +4,8 @@
 
 ```bash
 npm run build
-python -m http.server 4173 --bind 127.0.0.1 --directory out
+npx --yes serve@latest out
 ```
-
-Open `http://127.0.0.1:4173/`.
 
 Verify subpath portability (simulates GitHub Pages project site `/thirumanthiram`):
 
@@ -20,20 +18,6 @@ NEXT_PUBLIC_BASE_PATH=/thirumanthiram npm run build
 ```
 
 Reset `NEXT_PUBLIC_BASE_PATH` to empty (`""`) before building for root `/`.
-
-## First-Time Git Setup & GitHub Push
-
-`.gitignore` excludes `node_modules/`, `.next/`, `out/`, `.cache/`, `/cache/` (`19.3 MB` raw scrapes), `/public/data/`, `/public/thirumanthiram-songs.json`, `tsconfig.tsbuildinfo`, `.codegraph/`, and `.projectmem/`. `.gitattributes` enforces LF line endings so `data/checksums.sha256` stays valid on Windows.
-
-```bash
-git init -b main
-git status --short
-# Confirm ignored dirs (node_modules, out, cache, .cache, .codegraph, .projectmem) do NOT appear
-git add .
-git commit -m "feat: initial Thirumanthiram reading instrument, pipeline, and docs"
-git remote add origin https://github.com/<owner>/<repo>.git
-git push -u origin main
-```
 
 ## GitHub Pages CI/CD (`.github/workflows/deploy.yml`)
 
@@ -56,6 +40,7 @@ Workflow stages:
 ## Next.js Static Export Config (`next.config.ts`)
 
 - `output: 'export'`
+- `trailingSlash: true`
 - `images: { unoptimized: true }`
 - `poweredByHeader: false`
 - `reactStrictMode: true`
@@ -71,5 +56,5 @@ Workflow stages:
 | Checksum mismatch after clone on Windows | Ensure `.gitattributes` is committed and run `git add --renormalize .` or `git checkout -- data/` so files stay LF-encoded. |
 | Compiler skips rebuild when debugging script changes | Run `node scripts/build-thirumanthiram-json.mjs --force` or delete `.cache/tm-build.json`. |
 | Automated browser QA reports `DevToolsActivePort` missing | Open Chrome, navigate to `chrome://inspect/#remote-debugging`, enable remote debugging, and retry. |
-| `ta-IN` read-aloud reports no Tamil voice installed | Install a Tamil TTS voice in OS language settings (Windows: Settings → Time & Language → Speech). The reader gracefully degrades with a dismissible alert. |
+| `ta-IN` read-aloud reports no Tamil voice installed | Install a Tamil TTS voice in OS language settings. The reader gracefully degrades with a dismissible alert. |
 | `404` on `/data/chunks/chunk-*.json` under GitHub Pages | Confirm workflow passed `NEXT_PUBLIC_BASE_PATH` matching the repository subpath and `public/.nojekyll` exists in `./out`. |

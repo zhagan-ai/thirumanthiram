@@ -1,1 +1,0 @@
-"""Thirumanthiram canonical ingestion pipeline."""

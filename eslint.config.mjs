@@ -12,9 +12,7 @@ const eslintConfig = defineConfig([
     'public/data/**',
     'public/thirumanthiram-songs.json',
     'next-env.d.ts',
-    'cache/**',
     'data/**',
-    'pipeline/**',
     'tests/**',
   ]),
 ]);
