@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="தி">
+  <rect width="64" height="64" rx="14" fill="#06080F"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#D4A853" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="32" y="42" text-anchor="middle" font-family="'Noto Sans Tamil','Nirmala UI',sans-serif" font-size="30" font-weight="700" fill="#D4A853">தி</text>
+</svg>

@@ -1,0 +1,38 @@
+name: Bug Report
+description: Report a UI, rendering, search, audio, or build issue in the Thirumanthiram reader.
+labels: ['bug']
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: input
+    id: verse_id
+    attributes:
+      label: Verse ID or URL query (if applicable)
+      placeholder: tm-0767 / ?page=767
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      options:
+        - dark
+        - light
+        - abyss
+        - paper
+        - Not theme-specific
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, OS & Viewport
+      placeholder: Chrome 131, Windows 11, 1440x900 (or iOS Safari 375x812)
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console errors / reproduction steps
+      render: text

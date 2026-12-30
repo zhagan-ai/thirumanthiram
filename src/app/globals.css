@@ -1,0 +1,382 @@
+@import "tailwindcss";
+
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-canvas: #06080f;
+  --bg-canvas-layer:
+    radial-gradient(62% 52% at 10% 6%, rgba(34, 211, 238, 0.08) 0%, transparent 72%),
+    radial-gradient(58% 54% at 92% 94%, rgba(212, 168, 83, 0.09) 0%, transparent 72%);
+  --bg-surface: rgba(13, 18, 30, 0.76);
+  --bg-elevated: rgba(20, 27, 45, 0.9);
+  --text-primary: #f4f6fb;
+  --text-secondary: #9aa6bd;
+  --accent-primary: #d4a853;
+  --accent-secondary: #22d3ee;
+  --accent-secondary-text: #22d3ee;
+  --status-grammar: #f59e0b;
+  --border-hairline: rgba(255, 255, 255, 0.09);
+  --surface-blur: 22px;
+  --rail-divider: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(212, 168, 83, 0.34) 22%,
+    rgba(34, 211, 238, 0.28) 78%,
+    transparent
+  );
+  --backdrop-tint: rgba(2, 4, 10, 0.72);
+  --paper-grain-opacity: 0;
+  --shadow-stage: 0 28px 80px rgba(0, 0, 0, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --font-scale-factor: 1;
+  --verse-line-height: 1.95;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg-canvas: #f7f8fb;
+  --bg-canvas-layer:
+    radial-gradient(56% 48% at 14% 4%, rgba(2, 132, 199, 0.045) 0%, transparent 70%),
+    radial-gradient(52% 48% at 88% 96%, rgba(154, 107, 22, 0.05) 0%, transparent 70%);
+  --bg-surface: rgba(255, 255, 255, 0.88);
+  --bg-elevated: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --accent-primary: #9a6b16;
+  --accent-secondary: #0284c7;
+  /* WCAG AA >= 4.5:1 text companion for #0284C7 (5.93:1 on #FFFFFF) */
+  --accent-secondary-text: #0369a1;
+  --status-grammar: #b45309;
+  --border-hairline: rgba(15, 23, 42, 0.1);
+  --surface-blur: 16px;
+  --rail-divider: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(154, 107, 22, 0.28) 25%,
+    rgba(2, 132, 199, 0.24) 75%,
+    transparent
+  );
+  --backdrop-tint: rgba(15, 23, 42, 0.36);
+  --paper-grain-opacity: 0;
+  --shadow-stage: 0 22px 60px rgba(15, 23, 42, 0.08), 0 1px 0 rgba(255, 255, 255, 0.9) inset;
+}
+
+:root[data-theme="abyss"] {
+  color-scheme: dark;
+  --bg-canvas: #02060b;
+  --bg-canvas-layer:
+    radial-gradient(64% 58% at 22% 14%, rgba(20, 184, 166, 0.09) 0%, transparent 72%),
+    radial-gradient(56% 52% at 86% 88%, rgba(56, 189, 248, 0.06) 0%, transparent 72%);
+  --bg-surface: rgba(4, 14, 24, 0.82);
+  --bg-elevated: rgba(7, 22, 36, 0.94);
+  --text-primary: #e6fffa;
+  --text-secondary: #7fa8ad;
+  --accent-primary: #2dd4bf;
+  --accent-secondary: #38bdf8;
+  --accent-secondary-text: #38bdf8;
+  --status-grammar: #fbbf24;
+  --border-hairline: rgba(45, 212, 191, 0.16);
+  --surface-blur: 24px;
+  --rail-divider: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(45, 212, 191, 0.38) 22%,
+    rgba(56, 189, 248, 0.3) 78%,
+    transparent
+  );
+  --backdrop-tint: rgba(1, 5, 9, 0.78);
+  --paper-grain-opacity: 0;
+  --shadow-stage: 0 28px 88px rgba(0, 0, 0, 0.68), inset 0 1px 0 rgba(45, 212, 191, 0.12);
+}
+
+:root[data-theme="paper"] {
+  color-scheme: light;
+  --bg-canvas: #f3ebd8;
+  --bg-canvas-layer:
+    radial-gradient(68% 58% at 15% 10%, rgba(140, 74, 28, 0.05) 0%, transparent 70%),
+    radial-gradient(60% 52% at 86% 90%, rgba(61, 107, 89, 0.045) 0%, transparent 70%);
+  --bg-surface: #faf4e6;
+  --bg-elevated: #fffbf0;
+  --text-primary: #2b2118;
+  --text-secondary: #6b5844;
+  --accent-primary: #8c4a1c;
+  --accent-secondary: #3d6b59;
+  --accent-secondary-text: #3d6b59;
+  --status-grammar: #a14a00;
+  --border-hairline: rgba(43, 33, 24, 0.14);
+  --surface-blur: 0px;
+  --rail-divider: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(140, 74, 28, 0.28) 25%,
+    rgba(61, 107, 89, 0.22) 75%,
+    transparent
+  );
+  --backdrop-tint: rgba(43, 33, 24, 0.42);
+  --paper-grain-opacity: 0.035;
+  --shadow-stage: 0 20px 56px rgba(43, 33, 24, 0.12), inset 0 1px 0 rgba(255, 251, 240, 0.85);
+}
+
+:root[data-font-scale="S"] {
+  --font-scale-factor: 0.9;
+}
+:root[data-font-scale="M"] {
+  --font-scale-factor: 1;
+}
+:root[data-font-scale="L"] {
+  --font-scale-factor: 1.15;
+}
+:root[data-font-scale="XL"] {
+  --font-scale-factor: 1.3;
+}
+
+:root[data-line-spacing="normal"] {
+  --verse-line-height: 1.95;
+}
+:root[data-line-spacing="airy"] {
+  --verse-line-height: 2.22;
+}
+
+@theme inline {
+  --font-sans: var(--font-tamil), var(--font-display), system-ui, sans-serif;
+  --font-display: var(--font-display), var(--font-tamil), system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-tamil), var(--font-display), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+body {
+  background-image: var(--bg-canvas-layer);
+  background-attachment: fixed;
+  transition:
+    background-color 220ms ease,
+    color 220ms ease;
+}
+
+/* Subtle SVG fractal noise grain layer active strictly in paper (palm-leaf) theme */
+.tm-paper-grain {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: var(--paper-grain-opacity);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  transition: opacity 220ms ease;
+}
+
+.tm-surface {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  backdrop-filter: blur(var(--surface-blur));
+  -webkit-backdrop-filter: blur(var(--surface-blur));
+}
+
+.tm-elevated {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-hairline);
+}
+
+.tm-folio-stage {
+  position: relative;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  backdrop-filter: blur(var(--surface-blur));
+  -webkit-backdrop-filter: blur(var(--surface-blur));
+  box-shadow: var(--shadow-stage);
+}
+
+/* Subtle 10px x 1px corner registration marks on the central split-folio stage */
+.tm-folio-stage::before,
+.tm-folio-stage::after,
+.tm-folio-corners::before,
+.tm-folio-corners::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  pointer-events: none;
+  border-color: var(--accent-primary);
+  opacity: 0.72;
+}
+
+.tm-folio-stage::before {
+  top: -1px;
+  left: -1px;
+  border-top: 1px solid var(--accent-primary);
+  border-left: 1px solid var(--accent-primary);
+}
+.tm-folio-stage::after {
+  top: -1px;
+  right: -1px;
+  border-top: 1px solid var(--accent-primary);
+  border-right: 1px solid var(--accent-primary);
+}
+.tm-folio-corners::before {
+  bottom: -1px;
+  left: -1px;
+  border-bottom: 1px solid var(--accent-primary);
+  border-left: 1px solid var(--accent-primary);
+}
+.tm-folio-corners::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 1px solid var(--accent-primary);
+  border-right: 1px solid var(--accent-primary);
+}
+
+.tm-verse-divider {
+  background: var(--rail-divider);
+}
+
+.tm-verse-line {
+  font-family: var(--font-tamil), system-ui, sans-serif;
+  font-size: calc(clamp(1.125rem, 1.4vw, 1.375rem) * var(--font-scale-factor));
+  line-height: var(--verse-line-height);
+  padding-block: 0.22rem;
+  color: var(--text-primary);
+  overflow-wrap: break-word;
+}
+
+.tm-grammar-mark {
+  text-decoration: underline wavy var(--status-grammar);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.28em;
+  background-color: color-mix(in srgb, var(--status-grammar) 14%, transparent);
+  border-radius: 3px;
+  padding-inline: 2px;
+}
+
+/* Visible accessible keyboard focus ring across all four themes */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 2px;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* GPU-composited page transition strictly honoring prefers-reduced-motion */
+@media (prefers-reduced-motion: no-preference) {
+  .tm-verse-enter-next {
+    animation: tm-enter-next 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .tm-verse-enter-prev {
+    animation: tm-enter-prev 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .tm-toast-in {
+    animation: tm-toast-rise 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+@keyframes tm-enter-next {
+  from {
+    opacity: 0;
+    transform: translate3d(14px, 0, 0) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes tm-enter-prev {
+  from {
+    opacity: 0;
+    transform: translate3d(-14px, 0, 0) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes tm-toast-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+/* Native <dialog> modal scroll containment (no root overflow locking) */
+dialog.tm-command-dialog {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-primary);
+  max-width: min(56rem, calc(100vw - 1.5rem));
+  width: 100%;
+  max-height: min(86dvh, 48rem);
+  margin: auto;
+  overflow: visible;
+}
+
+dialog.tm-command-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.tm-command-dialog::backdrop {
+  background-color: var(--backdrop-tint);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Popover styling with @oddbird/popover-polyfill safe :is selector */
+.tm-font-popover {
+  inset: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-primary);
+}
+
+.tm-font-popover:is(:popover-open, .\:popover-open) {
+  display: block;
+}
+
+/* Off-screen drawer list rows only — never apply to above-the-fold folio */
+.tm-drawer-row {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 74px;
+  contain: layout style paint;
+}
+
+.tm-scrubber-track {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Subtle horizontal scroll strip for mobile filter chips */
+.tm-chip-strip {
+  display: flex;
+  gap: 0.4rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.tm-chip-strip::-webkit-scrollbar {
+  display: none;
+}

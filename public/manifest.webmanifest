@@ -1,0 +1,17 @@
+{
+  "name": "திருமந்திரம் · Thirumanthiram",
+  "short_name": "திருமந்திரம்",
+  "description": "Precision static reading instrument for all 3,047 canonical Tamil verses of Thirumoolar's Thirumanthiram.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#06080f",
+  "theme_color": "#06080f",
+  "lang": "ta",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

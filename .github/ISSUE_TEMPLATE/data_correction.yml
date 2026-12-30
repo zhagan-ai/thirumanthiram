@@ -1,0 +1,46 @@
+name: Data Correction
+description: Report an OCR artifact, Sandhi note, line-count issue, or missing reference in data/thirumanthiram.json.
+labels: ['data']
+body:
+  - type: input
+    id: verse_id
+    attributes:
+      label: Verse ID (required)
+      placeholder: tm-0800
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue Category
+      options:
+        - ocr-latin (stray ASCII/Latin character)
+        - missing-vallinam (Sandhi note)
+        - non-four-line (line count / trailing heading)
+        - missing-ref (thirumurai_ref / chapter_verse_number)
+        - variant-reading
+        - encoding-warning
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: current_text
+    attributes:
+      label: Current canonical text
+      description: Paste the exact verbatim line(s) from the reader or data/thirumanthiram.json.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_text
+    attributes:
+      label: Proposed text or annotation
+      description: Preserve classical archaic Sandhi unless backed by an authoritative edition.
+    validations:
+      required: true
+  - type: textarea
+    id: source_citation
+    attributes:
+      label: Authoritative Source Citation
+      description: Link or print reference (e.g., Project Madurai, Shaivam.org, Tamil Wikisource, or published edition).
+    validations:
+      required: true

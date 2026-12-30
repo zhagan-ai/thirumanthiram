@@ -1,0 +1,39 @@
+{
+  "name": "thirumanthiram-reader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flagship static-exported Next.js reading instrument for Thirumoolar's Thirumanthiram (3,047 canonical Tamil verses).",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/build-thirumanthiram-json.mjs && next dev",
+    "parse:data": "node scripts/build-thirumanthiram-json.mjs",
+    "prebuild": "node scripts/build-thirumanthiram-json.mjs",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "node --test tests/*.test.mjs",
+    "test:py": "python -m unittest discover -s tests -p \"test_*.py\"",
+    "verify": "npm run typecheck && npm run lint && npm test"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "next": "^16.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^16.0.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.0"
+  }
+}

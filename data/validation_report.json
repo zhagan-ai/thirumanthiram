@@ -1,0 +1,1400 @@
+{
+  "schema_valid": true,
+  "schema_error_count": 0,
+  "schema_errors": [],
+  "total_verses": 3047,
+  "counted_verses": 3047,
+  "total_matches_counted": true,
+  "expected_max_verse": 3047,
+  "min_verse": 1,
+  "max_verse": 3047,
+  "missing_integers_count": 0,
+  "missing_integers": [],
+  "unresolved_gaps": [],
+  "duplicate_ids": [],
+  "duplicate_verse_numbers": [],
+  "nfc_violations_count": 0,
+  "nfc_violations": [],
+  "text_mismatch_count": 0,
+  "text_mismatches": [],
+  "non_four_line_count": 16,
+  "non_four_line_verses": [
+    {
+      "id": "tm-0634",
+      "verse_number": 634,
+      "line_count": 5,
+      "source": "project_madurai",
+      "source_ref": "pmuni0009_01.html"
+    },
+    {
+      "id": "tm-0687",
+      "verse_number": 687,
+      "line_count": 5,
+      "source": "project_madurai",
+      "source_ref": "pmuni0009_01.html"
+    },
+    {
+      "id": "tm-1241",
+      "verse_number": 1241,
+      "line_count": 3,
+      "source": "tamil_wikisource",
+      "source_ref": "wikisource/tantram_4.json"
+    },
+    {
+      "id": "tm-1323",
+      "verse_number": 1323,
+      "line_count": 3,
+      "source": "tamil_wikisource",
+      "source_ref": "wikisource/tantram_4.json"
+    },
+    {
+      "id": "tm-1325",
+      "verse_number": 1325,
+      "line_count": 3,
+      "source": "tamil_wikisource",
+      "source_ref": "wikisource/tantram_4.json"
+    },
+    {
+      "id": "tm-1358",
+      "verse_number": 1358,
+      "line_count": 3,
+      "source": "tamil_wikisource",
+      "source_ref": "wikisource/tantram_4.json"
+    },
+    {
+      "id": "tm-1400",
+      "verse_number": 1400,
+      "line_count": 3,
+      "source": "tamil_wikisource",
+      "source_ref": "wikisource/tantram_4.json"
+    },
+    {
+      "id": "tm-1406",
+      "verse_number": 1406,
+      "line_count": 3,
+      "source": "tamil_wikisource",
+      "source_ref": "wikisource/tantram_4.json"
+    },
+    {
+      "id": "tm-2648",
+      "verse_number": 2648,
+      "line_count": 5,
+      "source": "project_madurai",
+      "source_ref": "pmuni0010_02.html"
+    },
+    {
+      "id": "tm-2721",
+      "verse_number": 2721,
+      "line_count": 5,
+      "source": "project_madurai",
+      "source_ref": "pmuni0010_03.html"
+    },
+    {
+      "id": "tm-2723",
+      "verse_number": 2723,
+      "line_count": 5,
+      "source": "project_madurai",
+      "source_ref": "pmuni0010_03.html"
+    },
+    {
+      "id": "tm-2731",
+      "verse_number": 2731,
+      "line_count": 5,
+      "source": "project_madurai",
+      "source_ref": "pmuni0010_03.html"
+    },
+    {
+      "id": "tm-2738",
+      "verse_number": 2738,
+      "line_count": 5,
+      "source": "project_madurai",
+      "source_ref": "pmuni0010_03.html"
+    },
+    {
+      "id": "tm-2748",
+      "verse_number": 2748,
+      "line_count": 5,
+      "source": "project_madurai",
+      "source_ref": "pmuni0010_03.html"
+    },
+    {
+      "id": "tm-2761",
+      "verse_number": 2761,
+      "line_count": 5,
+      "source": "project_madurai",
+      "source_ref": "pmuni0010_03.html"
+    },
+    {
+      "id": "tm-2981",
+      "verse_number": 2981,
+      "line_count": 5,
+      "source": "project_madurai",
+      "source_ref": "pmuni0010_03.html"
+    }
+  ],
+  "remaining_latin_artifacts_count": 9,
+  "remaining_latin_artifacts": [
+    {
+      "id": "tm-0767",
+      "verse_number": 767,
+      "source": "project_madurai",
+      "tokens": [
+        "ஔiயினுள்"
+      ]
+    },
+    {
+      "id": "tm-0790",
+      "verse_number": 790,
+      "source": "project_madurai",
+      "tokens": [
+        "வௌfளிவெண்",
+        "ஔfளிய",
+        "தௌfளிய"
+      ]
+    },
+    {
+      "id": "tm-0839",
+      "verse_number": 839,
+      "source": "project_madurai",
+      "tokens": [
+        "வௌiயை",
+        "வௌiயி",
+        "ஔiயை",
+        "தௌiவை",
+        "வௌiயை"
+      ]
+    },
+    {
+      "id": "tm-2158",
+      "verse_number": 2158,
+      "source": "project_madurai",
+      "tokens": [
+        "Yஊமை"
+      ]
+    },
+    {
+      "id": "tm-2375",
+      "verse_number": 2375,
+      "source": "project_madurai",
+      "tokens": [
+        "ஓர்iஉணர்"
+      ]
+    },
+    {
+      "id": "tm-2419",
+      "verse_number": 2419,
+      "source": "project_madurai",
+      "tokens": [
+        "மாயைiல்"
+      ]
+    },
+    {
+      "id": "tm-2474",
+      "verse_number": 2474,
+      "source": "project_madurai",
+      "tokens": [
+        "Yமூவயின்"
+      ]
+    },
+    {
+      "id": "tm-2714",
+      "verse_number": 2714,
+      "source": "project_madurai",
+      "tokens": [
+        "தீர்fப்பதும்"
+      ]
+    },
+    {
+      "id": "tm-2931",
+      "verse_number": 2931,
+      "source": "project_madurai",
+      "tokens": [
+        "புலர்fந்தது"
+      ]
+    }
+  ],
+  "source_counts": {
+    "project_madurai": 2665,
+    "tamil_wikisource": 382
+  },
+  "tantram_counts": {
+    "0": 112,
+    "1": 224,
+    "2": 212,
+    "3": 335,
+    "4": 535,
+    "5": 154,
+    "6": 131,
+    "7": 418,
+    "8": 527,
+    "9": 399
+  },
+  "missing_field_counts": {
+    "chapter_verse_number": 642,
+    "thirumurai_ref": 2925
+  },
+  "reconciliation": {
+    "pm_unique_verses": 2777,
+    "filled_from_wikisource_count": 270,
+    "filled_from_wikisource_range": [
+      1155,
+      3005
+    ],
+    "filled_from_shaivam_count": 0,
+    "repaired_from_wikisource": [
+      235,
+      427,
+      500,
+      632,
+      633,
+      635,
+      636,
+      637,
+      638,
+      670,
+      673,
+      675,
+      678,
+      679,
+      682,
+      683,
+      994,
+      1970,
+      2138
+    ],
+    "shaivam_ref_matches": 122,
+    "boundary_alignment_passed": true,
+    "boundary_checks": [
+      {
+        "verse_number": 1150,
+        "pm_prefix": "போற்றியென்பேன்பு",
+        "wikisource_prefix": "போற்றியென்பேன்பு",
+        "prefix_match": true
+      },
+      {
+        "verse_number": 1151,
+        "pm_prefix": "தொடியார்தடக்கைச்",
+        "wikisource_prefix": "தொடியார்தடக்கைச்",
+        "prefix_match": true
+      },
+      {
+        "verse_number": 1152,
+        "pm_prefix": "மெல்லிசைப்பாவைவி",
+        "wikisource_prefix": "மெல்லிசைப்பாவைவி",
+        "prefix_match": true
+      },
+      {
+        "verse_number": 1153,
+        "pm_prefix": "தாவிததவப்பொருள்த",
+        "wikisource_prefix": "தாவித்தவப்பொருள்",
+        "prefix_match": false
+      },
+      {
+        "verse_number": 1154,
+        "pm_prefix": "அதுஇதுஎன்பர்அவனை",
+        "wikisource_prefix": "அதுவிதுஎன்பார்அவ",
+        "prefix_match": false
+      },
+      {
+        "verse_number": 1419,
+        "pm_prefix": "ஊரும்உலகமும்ஓக்க",
+        "wikisource_prefix": "ஊரும்உலகமும்ஒக்க",
+        "prefix_match": true
+      },
+      {
+        "verse_number": 1420,
+        "pm_prefix": "சத்தும்அசத்துஞ்ச",
+        "wikisource_prefix": "சத்தும்அசத்தும்ச",
+        "prefix_match": true
+      },
+      {
+        "verse_number": 1421,
+        "pm_prefix": "கற்பனகற்றுக்கலைம",
+        "wikisource_prefix": "கற்பனைகற்றுக்கலை",
+        "prefix_match": false
+      },
+      {
+        "verse_number": 1422,
+        "pm_prefix": "வேதாந்தஞ்சுத்தம்",
+        "wikisource_prefix": "வேதாந்தஞ்சுத்தம்",
+        "prefix_match": true
+      },
+      {
+        "verse_number": 1423,
+        "pm_prefix": "இணையார்திருவடிஏத",
+        "wikisource_prefix": "இணையார்திருவடிஏத",
+        "prefix_match": true
+      },
+      {
+        "verse_number": 1424,
+        "pm_prefix": "காதுப்பொனார்ந்தக",
+        "wikisource_prefix": "காதுப்பொனார்ந்தக",
+        "prefix_match": true
+      },
+      {
+        "verse_number": 1425,
+        "pm_prefix": "கண்டங்கள்ஒன்பதுங",
+        "wikisource_prefix": "கண்டங்கள்ஒன்பதுங",
+        "prefix_match": true
+      }
+    ],
+    "legacy_ascii_replacements_count": 93,
+    "legacy_ascii_replacements": [
+      {
+        "verse_number": 550,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "நியமஞ்f",
+          "பராசக்fதி"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 552,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "யாகாரஞ்f",
+          "தியானஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 553,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "திசையுஞ்f",
+          "குளிர்fசடை"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 557,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "தவஞ்செபஞ்f",
+          "தானஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 563,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வீரஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 566,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "நடப்பிக்குஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 568,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "ஒன்றின்fகண்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 569,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "தௌiயக்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 579,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "பன்னிரெண்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 580,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "யுள்ளேழுஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 581,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "கென்றுஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 583,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌiயில்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 584,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "உருவிடுஞ்f",
+          "கருவிடுஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 587,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "நாடுங்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 588,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌiயுறத்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 599,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "ஔiகாட்டிப்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 600,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "ஔiதன்னைக்",
+          "வௌiகண்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 603,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "ஔiயுற"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 611,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "ஔfளி",
+          "வௌfளி"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 621,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌiயிற்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 622,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌiயுறக்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 624,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வந்நிலஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 631,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "யோகஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 641,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "தூவௌi"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 642,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "பேறெட்டாஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 646,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "நஞ்சனஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 655,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "fவீங்கு"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 658,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "fகு"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 663,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "எழுநூற்றஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 677,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌiயுற"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 680,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌiயுற"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 691,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வுமஔi"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 704,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "தானாஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 706,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "மரணஞ்f",
+          "இரணஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 723,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "ஔiயிங்கண்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 730,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "லிடம்வலஞ்f",
+          "கூத்துஞ்f",
+          "வௌiப்படுஞ்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 732,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "fதிரத்தினால்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 735,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "அண்டஞ்f",
+          "பிண்டஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 739,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "ஆகுஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 750,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "ஒத்திடுஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 758,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "ஆயிரஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 763,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "றிருக்குஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 769,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "மாகுஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 773,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "னிடம்வலஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 774,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "தௌiயிவ்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 775,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "அறியலாஞ்f",
+          "ஒன்பதுஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 783,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வகையாறஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 784,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "மூன்றாகுஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 785,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "மூன்றுஞ்f",
+          "வௌiச்செய்து"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 791,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌfளிவெண்",
+          "ஔfளிய"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 793,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "தௌiந்தே"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 797,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌfளி"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 804,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "தௌiயலு"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 806,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌiயாகச்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 812,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "யாளர்த்தஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 815,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "இருவௌfளி"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 818,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "ஔiயாகக்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 820,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "நூfளே",
+          "ஔiயதாங்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 822,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வாயுவுஞ்f",
+          "கடினமுஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 825,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "மாலையுஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 826,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌfளியு"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 827,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌiநிற்கும்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 833,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌfளிக்கே"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 834,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌfளி"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 836,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌfளிதா"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 837,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌfளியஞ்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 838,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "ஔiயை",
+          "வௌiயறி"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 844,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "ஔiயது"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 846,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "தௌiதரும்",
+          "ஔiதரு"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 847,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "நுகருஞ்f",
+          "தௌiயுச்சி"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 850,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "அகலிடஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 855,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "டனிfலின்",
+          "ரோனுக்குஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 857,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "தொடர்மூலஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 858,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "யாகுஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 860,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "மின்னுஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 862,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "தங்குஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 869,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "துதித்தெழுஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 870,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "ஊமர்fகள்",
+          "வௌiப்படுந்"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 871,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "கதிரையஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 878,
+        "pm_source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "யாறொடுஞ்f"
+        ],
+        "replaced_from": "wikisource/tantram_3.json"
+      },
+      {
+        "verse_number": 1002,
+        "pm_source_ref": "pmuni0009_02.html",
+        "artifacts": [
+          "பொனefனாளி"
+        ],
+        "replaced_from": "wikisource/tantram_4.json"
+      },
+      {
+        "verse_number": 1038,
+        "pm_source_ref": "pmuni0009_02.html",
+        "artifacts": [
+          "Yமூக்கு"
+        ],
+        "replaced_from": "wikisource/tantram_4.json"
+      },
+      {
+        "verse_number": 1082,
+        "pm_source_ref": "pmuni0009_02.html",
+        "artifacts": [
+          "ஒப்fபது"
+        ],
+        "replaced_from": "wikisource/tantram_4.json"
+      },
+      {
+        "verse_number": 1113,
+        "pm_source_ref": "pmuni0009_02.html",
+        "artifacts": [
+          "ஒன்fறி"
+        ],
+        "replaced_from": "wikisource/tantram_4.json"
+      },
+      {
+        "verse_number": 1118,
+        "pm_source_ref": "pmuni0009_02.html",
+        "artifacts": [
+          "fகைவரைப்"
+        ],
+        "replaced_from": "wikisource/tantram_4.json"
+      },
+      {
+        "verse_number": 1129,
+        "pm_source_ref": "pmuni0009_02.html",
+        "artifacts": [
+          "உரைசெய்Yயும்"
+        ],
+        "replaced_from": "wikisource/tantram_4.json"
+      },
+      {
+        "verse_number": 1502,
+        "pm_source_ref": "pmuni0009_03.html",
+        "artifacts": [
+          "miடல்மலர்"
+        ],
+        "replaced_from": "wikisource/tantram_5.json"
+      },
+      {
+        "verse_number": 1609,
+        "pm_source_ref": "pmuni0009_03.html",
+        "artifacts": [
+          "தன்aன"
+        ],
+        "replaced_from": "wikisource/tantram_6.json"
+      },
+      {
+        "verse_number": 1666,
+        "pm_source_ref": "pmuni0009_03.html",
+        "artifacts": [
+          "பூசுng"
+        ],
+        "replaced_from": "wikisource/tantram_6.json"
+      },
+      {
+        "verse_number": 1749,
+        "pm_source_ref": "pmuni0010_01.html",
+        "artifacts": [
+          "Yமூன்றினும்"
+        ],
+        "replaced_from": "wikisource/tantram_7.json"
+      },
+      {
+        "verse_number": 1864,
+        "pm_source_ref": "pmuni0010_01.html",
+        "artifacts": [
+          "தூfங்கிருள்"
+        ],
+        "replaced_from": "wikisource/tantram_7.json"
+      },
+      {
+        "verse_number": 1903,
+        "pm_source_ref": "pmuni0010_01.html",
+        "artifacts": [
+          "சமாதிaக"
+        ],
+        "replaced_from": "wikisource/tantram_7.json"
+      },
+      {
+        "verse_number": 2358,
+        "pm_source_ref": "pmuni0010_02.html",
+        "artifacts": [
+          "அழிவில்aல"
+        ],
+        "replaced_from": "wikisource/tantram_8.json"
+      }
+    ],
+    "legacy_ascii_unresolved": [
+      {
+        "verse_number": 767,
+        "source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "ஔiயினுள்"
+        ]
+      },
+      {
+        "verse_number": 790,
+        "source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌfளிவெண்",
+          "ஔfளிய",
+          "தௌfளிய"
+        ]
+      },
+      {
+        "verse_number": 839,
+        "source_ref": "pmuni0009_01.html",
+        "artifacts": [
+          "வௌiயை",
+          "வௌiயி",
+          "ஔiயை",
+          "தௌiவை",
+          "வௌiயை"
+        ]
+      },
+      {
+        "verse_number": 2158,
+        "source_ref": "pmuni0010_02.html",
+        "artifacts": [
+          "Yஊமை"
+        ]
+      },
+      {
+        "verse_number": 2375,
+        "source_ref": "pmuni0010_02.html",
+        "artifacts": [
+          "ஓர்iஉணர்"
+        ]
+      },
+      {
+        "verse_number": 2419,
+        "source_ref": "pmuni0010_02.html",
+        "artifacts": [
+          "மாயைiல்"
+        ]
+      },
+      {
+        "verse_number": 2474,
+        "source_ref": "pmuni0010_02.html",
+        "artifacts": [
+          "Yமூவயின்"
+        ]
+      },
+      {
+        "verse_number": 2714,
+        "source_ref": "pmuni0010_03.html",
+        "artifacts": [
+          "தீர்fப்பதும்"
+        ]
+      },
+      {
+        "verse_number": 2931,
+        "source_ref": "pmuni0010_03.html",
+        "artifacts": [
+          "புலர்fந்தது"
+        ]
+      }
+    ]
+  },
+  "sources": {
+    "project_madurai": {
+      "files": [
+        {
+          "filename": "pmuni0004.html",
+          "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0004.html",
+          "verse_count": 548,
+          "min_verse": 1,
+          "max_verse": 548,
+          "expected_range": [
+            1,
+            548
+          ],
+          "non_four_line_count": 3
+        },
+        {
+          "filename": "pmuni0009_01.html",
+          "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0009_01.html",
+          "verse_count": 335,
+          "min_verse": 549,
+          "max_verse": 883,
+          "expected_range": [
+            549,
+            883
+          ],
+          "non_four_line_count": 15
+        },
+        {
+          "filename": "pmuni0009_02.html",
+          "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0009_02.html",
+          "verse_count": 271,
+          "min_verse": 884,
+          "max_verse": 1154,
+          "expected_range": [
+            884,
+            1154
+          ],
+          "non_four_line_count": 1
+        },
+        {
+          "filename": "pmuni0009_03.html",
+          "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0009_03.html",
+          "verse_count": 285,
+          "min_verse": 1419,
+          "max_verse": 1703,
+          "expected_range": [
+            1419,
+            1703
+          ],
+          "non_four_line_count": 0
+        },
+        {
+          "filename": "pmuni0010_01.html",
+          "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0010_01.html",
+          "verse_count": 417,
+          "min_verse": 1704,
+          "max_verse": 2121,
+          "expected_range": [
+            1704,
+            2121
+          ],
+          "non_four_line_count": 1
+        },
+        {
+          "filename": "pmuni0010_02.html",
+          "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0010_02.html",
+          "verse_count": 527,
+          "min_verse": 2122,
+          "max_verse": 2648,
+          "expected_range": [
+            2122,
+            2648
+          ],
+          "non_four_line_count": 2
+        },
+        {
+          "filename": "pmuni0010_03.html",
+          "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0010_03.html",
+          "verse_count": 399,
+          "min_verse": 2649,
+          "max_verse": 3047,
+          "expected_range": [
+            2649,
+            3047
+          ],
+          "non_four_line_count": 7
+        }
+      ]
+    },
+    "shaivam_org": {
+      "discovered_slugs": 231,
+      "fetched_chapters": 39,
+      "tamil_verses_extracted": 112,
+      "truncated_ssr_chapters_count": 36,
+      "truncated_ssr_chapters": [
+        "10.00.01 (thirumoolar-nayanar-thirumandiram-payiram-kadavul-vazhthu)",
+        "10.01.01 (thirumoolar-nayanar-thirumandiram-payiram-mummoorthikalin-muraimai)",
+        "10.01.02 (thirumoolar-nayanar-thirumandiram-payiram-vetha-sirappu)",
+        "10.01.03 (thirumoolar-nayanar-thirumandiram-payiram-agama-sirappu)",
+        "10.03.01 (thirumoolar-nayanar-thirumandiram-tantiram-3-ataingkayogam)",
+        "10.03.03 (thirumoolar-nayanar-thirumandiram-tantiram-3-niyamam)",
+        "10.03.04 (thirumoolar-nayanar-thirumandiram-tantiram-3-athnam)",
+        "10.03.05 (thirumoolar-nayanar-thirumandiram-tantiram-3-piranayamam)",
+        "10.03.06 (thirumoolar-nayanar-thirumandiram-tantiram-3-pirathiyakaram)",
+        "10.03.07 (thirumoolar-nayanar-thirumandiram-tantiram-3-dharanai)",
+        "10.03.08 (thirumoolar-nayanar-thirumandiram-tantiram-3-dhyanam)",
+        "10.03.09 (thirumoolar-nayanar-thirumandiram-tantiram-3-samadhi)",
+        "10.03.10 (thirumoolar-nayanar-thirumandiram-tantiram-3-attangayogam-peru)",
+        "10.03.11 (thirumoolar-nayanar-thirumandiram-tantiram-3-attamasidhi)",
+        "10.03.12 (thirumoolar-nayanar-thirumandiram-tantiram-3-kalai-nilai)",
+        "10.03.13 (thirumoolar-nayanar-thirumandiram-tantiram-3-kayasidhdhi-upayam)",
+        "10.03.14 (thirumoolar-nayanar-thirumandiram-tantiram-3-kala-chakaram)",
+        "10.03.15 (thirumoolar-nayanar-thirumandiram-tantiram-3-ayul-parichai)",
+        "10.03.16 (thirumoolar-nayanar-thirumandiram-tantiram-3-varasaram)",
+        "10.03.18 (thirumoolar-nayanar-thirumandiram-tantiram-3-kesariyogam)",
+        "10.03.19 (thirumoolar-nayanar-thirumandiram-tantiram-3-pariyangkayogam)",
+        "10.03.20 (thirumoolar-nayanar-thirumandiram-tantiram-3-amuridharanai)",
+        "10.03.21 (thirumoolar-nayanar-thirumandiram-tantiram-3-chandrayogam)",
+        "10.04.01 (thirumoolar-nayanar-thirumandiram-tantiram-4-asapai)",
+        "10.04.02 (thirumoolar-nayanar-thirumandiram-tantiram-4-thiruambala-chakkaram)",
+        "10.04.03 (thirumoolar-nayanar-thirumandiram-tantiram-4-aruchanai)",
+        "10.04.04 (thirumoolar-nayanar-thirumandiram-tantiram-4-navaguntam)",
+        "10.04.05 (thirumoolar-nayanar-thirumandiram-tantiram-4-sakthibedham)",
+        "10.04.06 (thirumoolar-nayanar-thirumandiram-tantiram-4-vayiravimandiram)",
+        "10.04.07 (thirumoolar-nayanar-thirumandiram-tantiram-4-purana-shakthi)",
+        "10.04.08 (thirumoolar-nayanar-thirumandiram-tantiram-4-atharavatheyam)",
+        "10.04.09 (thirumoolar-nayanar-thirumandiram-tantiram-4-yerolichakaram)",
+        "10.04.10 (thirumoolar-nayanar-thirumandiram-tantiram-4-vayiravachakaram)",
+        "10.04.11 (thirumoolar-nayanar-thirumandiram-tantiram-4-sambavi-mandalam-chakkaram)",
+        "10.04.12 (thirumoolar-nayanar-thirumandiram-tantiram-4-buvanapathi-chakram)",
+        "10.04.13 (thirumoolar-nayanar-thirumandiram-tantiram-4-navarkarichakaram)"
+      ],
+      "errors": []
+    },
+    "tamil_wikisource": {
+      "pages": [
+        {
+          "tantram": 0,
+          "title": "திருமந்திரம்/பாயிரம்",
+          "file": "wikisource/payiram.json",
+          "verse_count": 112,
+          "min_verse": 1,
+          "max_verse": 112
+        },
+        {
+          "tantram": 1,
+          "title": "திருமந்திரம்/முதலாம் தந்திரம்",
+          "file": "wikisource/tantram_1.json",
+          "verse_count": 224,
+          "min_verse": 113,
+          "max_verse": 336
+        },
+        {
+          "tantram": 2,
+          "title": "திருமந்திரம்/இரண்டாம் தந்திரம்",
+          "file": "wikisource/tantram_2.json",
+          "verse_count": 212,
+          "min_verse": 337,
+          "max_verse": 548
+        },
+        {
+          "tantram": 3,
+          "title": "திருமந்திரம்/மூன்றாம் தந்திரம்",
+          "file": "wikisource/tantram_3.json",
+          "verse_count": 335,
+          "min_verse": 549,
+          "max_verse": 883
+        },
+        {
+          "tantram": 4,
+          "title": "திருமந்திரம்/நான்காம் தந்திரம்",
+          "file": "wikisource/tantram_4.json",
+          "verse_count": 535,
+          "min_verse": 884,
+          "max_verse": 1418
+        },
+        {
+          "tantram": 5,
+          "title": "திருமந்திரம்/ஐந்தாம் தந்திரம்",
+          "file": "wikisource/tantram_5.json",
+          "verse_count": 154,
+          "min_verse": 1419,
+          "max_verse": 1572
+        },
+        {
+          "tantram": 6,
+          "title": "திருமந்திரம்/ஆறாம் தந்திரம்",
+          "file": "wikisource/tantram_6.json",
+          "verse_count": 131,
+          "min_verse": 1573,
+          "max_verse": 1708
+        },
+        {
+          "tantram": 7,
+          "title": "திருமந்திரம்/ஏழாம் தந்திரம்",
+          "file": "wikisource/tantram_7.json",
+          "verse_count": 418,
+          "min_verse": 1443,
+          "max_verse": 3065
+        },
+        {
+          "tantram": 8,
+          "title": "திருமந்திரம்/எட்டாம் தந்திரம்",
+          "file": "wikisource/tantram_8.json",
+          "verse_count": 526,
+          "min_verse": 1519,
+          "max_verse": 2647
+        },
+        {
+          "tantram": 9,
+          "title": "திருமந்திரம்/ஒன்பதாம் தந்திரம்",
+          "file": "wikisource/tantram_9.json",
+          "verse_count": 399,
+          "min_verse": 2648,
+          "max_verse": 3046
+        }
+      ]
+    }
+  }
+}
